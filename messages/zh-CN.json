@@ -1,0 +1,1489 @@
+{
+  "common": {
+    "close": "关闭"
+  },
+  "team": {
+    "tabs": {
+      "overview": "概览",
+      "members": "成员",
+      "resources": "资源",
+      "settings": "设置"
+    },
+    "header": {
+      "members": "成员",
+      "resources": "资源",
+      "settings": "设置",
+      "more": "更多"
+    },
+    "overview": {
+      "about": "关于",
+      "created": "创建于 {date}",
+      "recentMembers": "团队成员",
+      "recentResources": "团队资源",
+      "memberCount": "{count} 位成员",
+      "resourceCount": "{count} 个资源",
+      "viewAll": "查看全部",
+      "noMembers": "暂无成员",
+      "noResources": "暂无资源"
+    },
+    "members": {
+      "remove": "移除成员",
+      "removeFailed": "移除失败，请重试",
+      "title": "团队成员",
+      "description": "共 {count} 位成员",
+      "joinedAt": "加入于 {date}",
+      "invite": "邀请成员",
+      "removeMember": "移除成员",
+      "actions": "操作",
+      "empty": "暂无成员",
+      "pagination": "{page} / {total}"
+    },
+    "resources": {
+      "title": "团队资源",
+      "description": "共 {count} 个资源",
+      "empty": "暂无资源"
+    },
+    "settings": {
+      "ariaLabel": "团队设置表单",
+      "sections": {
+        "general": {
+          "title": "基本信息",
+          "description": "设置团队的名称和简介"
+        },
+        "danger": {
+          "title": "危险操作",
+          "description": "删除团队后无法恢复，请谨慎操作。"
+        }
+      },
+      "fields": {
+        "name": {
+          "label": "团队名称",
+          "placeholder": "输入团队名称"
+        },
+        "description": {
+          "label": "团队简介",
+          "placeholder": "介绍一下你的团队…",
+          "description": "最多 500 个字符"
+        }
+      },
+      "actions": {
+        "save": "保存更改",
+        "saving": "保存中...",
+        "delete": "删除团队"
+      },
+      "errors": {
+        "nameRequired": "请填写团队名称",
+        "descriptionTooLong": "团队简介不能超过 500 个字符"
+      },
+      "toast": {
+        "updateSuccess": {
+          "title": "保存成功",
+          "description": "团队设置已更新"
+        },
+        "updateError": {
+          "title": "保存失败",
+          "description": "更新团队设置时出错，请重试"
+        },
+        "deleteSuccess": {
+          "title": "删除成功",
+          "description": "团队已删除"
+        },
+        "deleteError": {
+          "title": "删除失败",
+          "description": "删除团队时出错，请重试"
+        }
+      },
+      "deleteDialog": {
+        "title": "确认删除团队",
+        "description": "删除团队 {name} 后，所有资源和成员数据将被永久删除，此操作不可撤销。",
+        "confirmPrompt": "请输入团队 ID「{slug}」以确认删除：",
+        "cancel": "取消",
+        "confirm": "删除团队",
+        "deleting": "删除中..."
+      }
+    }
+  },
+  "invite": {
+    "loginRequired": "请使用被邀请的账号登录后重新打开邀请链接。",
+    "login": "登录",
+    "invitedYou": "邀请你加入团队",
+    "asRole": "作为 {role}",
+    "message": "邀请消息",
+    "expired": "邀请已过期",
+    "expiredDescription": "请联系团队管理员重新发送邀请。",
+    "acceptInvitation": "接受邀请",
+    "declineInvitation": "拒绝邀请",
+    "accepting": "接受中...",
+    "declining": "拒绝中...",
+    "footer": "接受邀请后，你将成为该团队的成员。",
+    "accept": {
+      "success": {
+        "title": "已加入团队",
+        "description": "欢迎加入 {team}！"
+      },
+      "error": {
+        "title": "加入失败",
+        "description": "接受邀请时发生错误，请稍后重试。"
+      }
+    },
+    "decline": {
+      "success": {
+        "title": "已拒绝邀请",
+        "description": "你已拒绝此次邀请。"
+      },
+      "error": {
+        "title": "操作失败",
+        "description": "拒绝邀请时发生错误，请稍后重试。"
+      }
+    },
+    "error": {
+      "title": "邀请无效",
+      "description": "该邀请链接无效或已过期。",
+      "backHome": "返回首页"
+    }
+  },
+  "header": {
+    "plugins": "插件",
+    "mods": "模组",
+    "maps": "地图",
+    "resourcePacks": "材质",
+    "shaderPacks": "光影",
+    "signIn": "登录",
+    "signedInAs": "登录身份",
+    "profile": "个人资料",
+    "logout": "退出登录",
+    "resendVerificationEmail": "重新发送验证邮件",
+    "verificationEmailSent": "验证邮件已发送！",
+    "verificationEmailFailed": "发送验证邮件失败。",
+    "createTeam": "新建团队",
+    "createResource": "新建资源"
+  },
+  "new": {
+    "team": {
+      "title": "创建团队",
+      "subtitle": "团队可以让你与他人协作管理资源。",
+      "steps": {
+        "details": "填写信息",
+        "members": "邀请成员",
+        "settings": "团队设置"
+      },
+      "form": {
+        "ariaLabel": "创建团队",
+        "heading": "团队信息",
+        "name": {
+          "label": "团队名称",
+          "placeholder": "我的团队"
+        },
+        "slug": {
+          "label": "团队 ID",
+          "placeholder": "my-team",
+          "description": "团队主页地址：lensocraft.com/{slug}",
+          "checking": "检查中…",
+          "available": "可以使用",
+          "unavailable": "已被占用",
+          "checkError": "无法检查可用性"
+        },
+        "description": {
+          "label": "团队简介",
+          "placeholder": "介绍一下你的团队…",
+          "hint": "可选，最多 256 个字符"
+        },
+        "cancel": "取消",
+        "submit": "创建团队"
+      },
+      "errors": {
+        "nameRequired": "请填写团队名称。",
+        "slugRequired": "请填写团队 ID。",
+        "slugInvalid": "团队 ID 只能包含小写字母、数字和连字符。",
+        "slugUnavailable": "此团队 ID 已被占用，请换一个。",
+        "slugUnavailableTitle": "ID 不可用",
+        "descriptionTooLong": "团队简介不能超过 256 个字符。",
+        "createFailedTitle": "创建失败",
+        "createFailedDescription": "创建团队时发生错误，请稍后重试。"
+      },
+      "success": {
+        "title": "团队创建成功！",
+        "description": "你的团队已成功创建。"
+      },
+      "invite": {
+        "subtitle": "邀请成员加入你的团队，一起协作管理资源。",
+        "form": {
+          "ariaLabel": "邀请团队成员",
+          "heading": "邀请成员",
+          "member": "成员",
+          "email": {
+            "label": "邮箱地址",
+            "placeholder": "name@example.com",
+            "description": "输入要邀请的成员邮箱地址"
+          },
+          "role": {
+            "label": "角色",
+            "placeholder": "选择角色",
+            "description": "为成员分配团队角色"
+          },
+          "message": {
+            "label": "邀请消息（可选）",
+            "placeholder": "欢迎加入我们的团队！",
+            "description": "添加个性化的邀请消息，最多 500 个字符"
+          },
+          "addMember": "添加更多成员",
+          "cancel": "取消",
+          "skip": "跳过",
+          "submit": "发送邀请"
+        },
+        "errors": {
+          "emailInvalid": "请输入有效的邮箱地址。",
+          "roleRequired": "请选择成员角色。",
+          "messageTooLong": "邀请消息不能超过 500 个字符。",
+          "inviteFailedTitle": "邀请失败",
+          "inviteFailedDescription": "发送邀请时发生错误，请稍后重试。"
+        },
+        "success": {
+          "title": "邀请已发送！",
+          "description": "成员将收到邀请邮件。"
+        }
+      }
+    },
+    "resource": {
+      "title": "创建资源",
+      "subtitle": "发布你的模组、插件或资源包。",
+      "note": "创建后可以继续完善资源详情、上传文件和设置版本。",
+      "steps": {
+        "type": "选择类型",
+        "basics": "基本信息"
+      },
+      "typeSelection": {
+        "heading": "选择资源类型",
+        "description": "选择你要发布的资源类型。"
+      },
+      "typeDescriptions": {
+        "mod": "为 Minecraft 添加新内容、机制或功能的修改。",
+        "plugin": "运行在服务端的扩展，无需客户端安装。",
+        "resourcepack": "替换或增强游戏的纹理、声音和模型。",
+        "shaderpack": "改变游戏的光影效果和视觉表现。",
+        "modpack": "精心搭配的模组合集，开箱即用。",
+        "datapack": "使用原版数据包系统修改游戏内容。",
+        "map": "自定义的游戏地图，探索未知世界。"
+      },
+      "form": {
+        "ariaLabel": "创建资源",
+        "heading": "基本信息",
+        "type": {
+          "label": "资源类型",
+          "placeholder": "选择资源类型",
+          "options": {
+            "mod": "模组",
+            "plugin": "插件",
+            "resourcepack": "资源包",
+            "shaderpack": "光影",
+            "modpack": "整合包",
+            "datapack": "数据包",
+            "map": "地图"
+          }
+        },
+        "name": {
+          "label": "资源名称",
+          "placeholder": "My Awesome Mod"
+        },
+        "slug": {
+          "label": "资源 ID",
+          "placeholder": "my-awesome-mod",
+          "description": "资源页面地址：lensocraft.com/{handle}/{slug}",
+          "checking": "检查中…",
+          "available": "可以使用",
+          "unavailable": "已被占用",
+          "checkError": "无法检查可用性"
+        },
+        "owner": {
+          "label": "归属",
+          "placeholder": "选择资源归属",
+          "description": "选择资源归属后，团队成员也可以协作管理。",
+          "options": {
+            "personal": "个人",
+            "team": "团队"
+          },
+          "loading": "正在获取团队…",
+          "empty": "你还没有加入任何团队。",
+          "error": "无法获取团队列表"
+        },
+        "summary": {
+          "label": "简短描述",
+          "placeholder": "用一两句话介绍你的资源…",
+          "hint": "会显示在搜索结果中，最多 256 个字符"
+        },
+        "cancel": "取消",
+        "back": "返回",
+        "continue": "继续",
+        "submit": "创建资源",
+        "game": {
+          "label": "游戏专区"
+        }
+      },
+      "errors": {
+        "nameRequired": "请填写资源名称。",
+        "slugRequired": "请填写资源 ID。",
+        "slugInvalid": "资源 ID 只能包含小写字母、数字和连字符。",
+        "slugUnavailable": "此资源 ID 已被占用，请换一个。",
+        "slugUnavailableTitle": "ID 不可用",
+        "typeRequired": "请选择资源类型。",
+        "ownerRequired": "请选择资源归属。",
+        "summaryRequired": "请填写简短描述。",
+        "summaryTooLong": "简短描述不能超过 256 个字符。",
+        "createFailedTitle": "创建失败",
+        "createFailedDescription": "创建资源时发生错误，请稍后重试。"
+      },
+      "success": {
+        "title": "资源创建成功！",
+        "description": "你的资源已成功创建。"
+      }
+    }
+  },
+  "home": {
+    "announcement": "Zephyrion 全新版本上线，立即体验更流畅的冒险旅程。",
+    "announcementLabel": "最新公告",
+    "ctaNote": "为玩家、服务器与创作者准备的精选内容",
+    "heroSubtitle": "在社区驱动的开放平台上查找模组、整合包、材质、光影与服务端插件。",
+    "heroTitle": "探索与分享 Minecraft 资源",
+    "primaryCta": "开始探索",
+    "secondaryCta": "发布你的作品"
+  },
+  "legal": {
+    "lastUpdated": "最后更新：{date}",
+    "contact": {
+      "terms": "如需反馈或对条款有疑问，请发送邮件至 <link>hello@lensocraft.com</link>，我们会尽快响应。",
+      "privacy": "如需访问、更正或删除你的数据，欢迎通过 <link>privacy@lensocraft.com</link> 与我们联系。我们将尽快响应。"
+    },
+    "terms": {
+      "tag": "Terms",
+      "title": "服务条款",
+      "description": "在使用 Lensocraft 之前，请仔细阅读本条款。遵守规范能帮助我们为创作者与玩家提供安全、可信且可持续的内容生态。",
+      "sections": {
+        "overview": {
+          "title": "服务总则",
+          "accent": "我们致力于提供稳定、透明的资源分享体验。",
+          "points": {
+            "1": "使用 Lensocraft 即表示你同意遵守本服务条款和相关政策。",
+            "2": "我们会持续改进功能与内容，并保留根据需要调整服务的权利。"
+          }
+        },
+        "account": {
+          "title": "账号与安全",
+          "points": {
+            "1": "请使用真实且可联系的邮箱信息，并妥善保管登录凭据。",
+            "2": "如发现账号异常、泄露或被盗用，请立即更改密码并联系我们。",
+            "3": "我们可能基于安全或合规需要暂停或限制存在风险的账号。"
+          }
+        },
+        "content": {
+          "title": "资源与内容",
+          "points": {
+            "1": "上传或分享的资源应遵守相关法律法规，不得包含侵权、违法或恶意内容。",
+            "2": "请为你的资源提供准确描述、来源及许可证信息，尊重创作者权益。",
+            "3": "若资源涉及第三方依赖，请在说明中清晰列出安装或授权要求。"
+          }
+        },
+        "conduct": {
+          "title": "使用规范",
+          "points": {
+            "1": "禁止以任何形式干扰或破坏平台正常运行，包括但不限于攻击、爬虫滥用或恶意刷量。",
+            "2": "不得滥用评论、评分或反馈渠道进行骚扰、广告或误导性行为。",
+            "3": "对于可能影响其他用户体验或平台安全的操作，我们保留限制或移除的权利。"
+          }
+        },
+        "disclaimer": {
+          "title": "免责声明",
+          "points": {
+            "1": "平台提供的资源由创作者或社区成员上传，我们不对第三方内容的适配性、稳定性或合规性做出保证。",
+            "2": "在使用资源前，请自行备份数据并在受控环境中测试；因此产生的损失由用户自行承担。",
+            "3": "我们会尽力保障服务可用性，但因不可抗力或第三方因素导致的中断或数据丢失，平台不承担连带责任。"
+          }
+        },
+        "updates": {
+          "title": "条款更新",
+          "points": {
+            "1": "当条款有重大调整时，我们会通过站内通知或公告形式提醒你关注。",
+            "2": "继续使用服务即表示接受更新后的条款；如不同意，请停止使用并联系我们处理相关事宜。"
+          }
+        }
+      }
+    },
+    "privacy": {
+      "tag": "Privacy",
+      "title": "隐私政策",
+      "description": "我们重视你的隐私与数据控制权。本政策解释我们收集哪些信息、如何使用，以及你可以如何管理它们。",
+      "sections": {
+        "dataTypes": {
+          "title": "收集的数据类型",
+          "detail": "我们仅收集提供和改进服务所需的最小必要信息，并尊重你的选择。",
+          "items": {
+            "1": "账号信息：邮箱、昵称及用于展示的公开资料。",
+            "2": "使用数据：功能点击、错误日志与性能指标，用于优化体验。",
+            "3": "设备信息：浏览器类型、语言与基础设备标识，用于防欺诈与适配。"
+          }
+        },
+        "usage": {
+          "title": "数据的使用与存储",
+          "detail": "数据主要用于账号安全、内容分发、故障排查与体验优化，并遵循最小化和分级访问原则。",
+          "items": {
+            "1": "我们会限制数据访问范围，只有具备必要权限的成员才能查看相关信息。",
+            "2": "日志与分析数据会按照业务需求设定合理留存周期，过期后会删除或匿名化处理。",
+            "3": "若需跨区域存储或处理数据，会提前说明并在必要时征得同意。"
+          }
+        },
+        "cookies": {
+          "title": "Cookie 与同类技术",
+          "detail": "我们使用必要 Cookie 维持会话与安全，使用分析类 Cookie 评估功能表现；你可以在浏览器中禁用非必要 Cookie，但可能影响登录与个性化体验。",
+          "items": {
+            "1": "必要 Cookie：用于身份验证、防御 CSRF 和维持会话。",
+            "2": "偏好与分析 Cookie：用于保存界面语言、主题，以及评估常用功能表现。",
+            "3": "第三方嵌入：当你访问外部链接或嵌入内容时，可能由第三方设置 Cookie，请参阅其隐私政策。"
+          }
+        },
+        "sharing": {
+          "title": "共享与第三方",
+          "detail": "我们不会出售个人信息，仅在提供服务所必需或法律要求的情况下共享数据。",
+          "items": {
+            "1": "基础设施与安全供应商（如云存储、日志与监测服务）仅能访问提供其服务所需的最小数据。",
+            "2": "当法律要求或为保护用户、平台安全时，我们可能披露必要信息。",
+            "3": "如需与合作方共享额外数据，会在使用前告知并征求同意。"
+          }
+        },
+        "rights": {
+          "title": "你的权利",
+          "detail": "你可以随时联系以行使对个人信息的相关权利，我们会在合理时间内处理。",
+          "items": {
+            "1": "访问与导出：请求获取我们持有的你的相关个人信息。",
+            "2": "更正与删除：更新资料或删除不再需要的账号与数据（法律或合规要求保存的数据除外）。",
+            "3": "撤回同意：当处理基于同意时，你可随时撤回，可能影响部分功能体验。"
+          }
+        },
+        "minors": {
+          "title": "未成年人保护",
+          "detail": "若你未满法定年龄，请在监护人同意下使用本服务。我们会在发现未获授权的未成年人账号后采取限制或删除措施。",
+          "items": {
+            "1": "监护人可联系我们查询、更新或删除相关账号与数据。",
+            "2": "如发现未成年人提供了未经监护人许可的个人信息，请通知我们及时处理。"
+          }
+        }
+      }
+    }
+  },
+  "auth": {
+    "signUp": {
+      "title": "欢迎回来",
+      "subtitle": "已有账号？",
+      "signInCta": "登录",
+      "form": {
+        "ariaLabel": "创建账号",
+        "username": {
+          "label": "用户名",
+          "placeholder": "便于他人认识你"
+        },
+        "email": {
+          "label": "邮箱",
+          "placeholder": "name@example.com",
+          "description": "用于登录与接收通知。"
+        },
+        "password": {
+          "label": "密码",
+          "placeholder": "至少 12 位，建议使用较长的口令"
+        },
+        "confirmPassword": {
+          "label": "确认密码",
+          "placeholder": "再次输入密码"
+        },
+        "acceptTerms": {
+          "label": "我已阅读并同意服务条款",
+          "link": "查看条款详情"
+        },
+        "policiesNotice": "你确认已阅读并同意我们的<tos>服务条款</tos>与<privacy>隐私政策</privacy>。",
+        "submit": "创建账号"
+      },
+      "errors": {
+        "usernameRequired": "请填写用户名。",
+        "emailInvalid": "请输入有效的邮箱地址。",
+        "passwordLength": "密码至少需要 12 位。",
+        "confirmPasswordRequired": "请再次输入密码。",
+        "passwordMismatch": "两次输入的密码不一致。",
+        "acceptTerms": "请先同意服务条款。",
+        "signUpFailedTitle": "注册失败",
+        "signUpFailedDescription": "注册时发生错误，请稍后重试。",
+        "CONFLICT": "该邮箱或用户名已被使用。",
+        "BAD_REQUEST": "请求格式有误，请检查输入。",
+        "VALIDATION_ERROR": "输入信息有误，请检查后重试。",
+        "INTERNAL_ERROR": "服务器错误，请稍后重试。"
+      },
+      "success": {
+        "signUpSuccessTitle": "注册成功！",
+        "signUpSuccessDescription": "欢迎加入 LensoCraft！"
+      }
+    },
+    "signIn": {
+      "title": "欢迎回来",
+      "subtitle": "还没有账号？",
+      "signUpCta": "注册",
+      "form": {
+        "ariaLabel": "登录账号",
+        "identifier": {
+          "label": "邮箱或用户名",
+          "placeholder": "请输入邮箱或用户名"
+        },
+        "password": {
+          "label": "密码",
+          "placeholder": "请输入你的密码"
+        },
+        "submit": "登录"
+      },
+      "errors": {
+        "identifierRequired": "请输入邮箱或用户名。",
+        "passwordRequired": "请输入密码。",
+        "signInFailedTitle": "登录失败",
+        "signInFailedDescription": "登录时发生错误，请稍后重试。",
+        "UNAUTHORIZED": "邮箱/用户名或密码错误。",
+        "FORBIDDEN": "账号已被禁用，请联系客服。",
+        "TOO_MANY_REQUESTS": "登录尝试过多，请稍后再试。",
+        "BAD_REQUEST": "请求格式有误，请检查输入。",
+        "INTERNAL_ERROR": "服务器错误，请稍后重试。"
+      },
+      "success": {
+        "signInSuccessTitle": "登录成功",
+        "signInSuccessDescription": "欢迎回来！"
+      }
+    },
+    "verifyEmail": {
+      "verifying": {
+        "title": "正在验证邮箱...",
+        "description": "请稍候，我们正在验证你的邮箱地址。"
+      },
+      "success": {
+        "title": "邮箱验证成功！",
+        "description": "你的邮箱已成功验证，即将跳转到首页..."
+      },
+      "error": {
+        "title": "验证失败",
+        "description": "验证链接无效或已过期，请重新请求验证邮件。",
+        "cta": "返回首页"
+      }
+    }
+  },
+  "resource": {
+    "filters": {
+      "game": "游戏",
+      "gameVersion": "游戏版本",
+      "loader": "加载器",
+      "license": "许可证",
+      "categories": "分类",
+      "searchVersionsLabel": "搜索游戏版本",
+      "searchVersionsPlaceholder": "搜索版本…",
+      "noVersions": "没有匹配的版本。",
+      "showAllVersions": "显示全部版本",
+      "selectVersion": "选择版本 {version}",
+      "selectLoader": "选择 {loader}",
+      "excludeLoader": "排除 {loader}",
+      "selectLicense": "选择 {license}",
+      "excludeLicense": "排除 {license}",
+      "selectCategory": "选择分类 {category}",
+      "excludeCategory": "排除分类 {category}",
+      "showMore": "显示更多",
+      "showFewer": "收起"
+    },
+    "toolbar": {
+      "searchLabel": "搜索",
+      "searchPlaceholder": "搜索…",
+      "sortBy": "排序：",
+      "view": "每页：",
+      "sort": {
+        "relevance": "按相关度排序",
+        "downloads": "下载量最高",
+        "updated": "最近更新",
+        "followers": "关注最多"
+      },
+      "viewDensity": "切换视图密度",
+      "list": "列表",
+      "grid": "网格"
+    },
+    "stats": {
+      "downloads": "下载量",
+      "followers": "关注",
+      "updated": "更新"
+    },
+    "header": {
+      "download": "下载",
+      "follow": "关注",
+      "bookmark": "收藏",
+      "more": "更多操作"
+    },
+    "versions": {
+      "title": "版本历史",
+      "count": "共 {count} 个版本",
+      "empty": {
+        "title": "暂无版本",
+        "description": "该资源还没有发布任何版本"
+      },
+      "columns": {
+        "name": "名称",
+        "gameVersion": "游戏版本",
+        "platform": "平台",
+        "publishedAt": "发布时间",
+        "downloads": "下载量",
+        "download": "下载",
+        "actions": "操作"
+      },
+      "emptyValue": "—",
+      "size": "大小 {size}",
+      "download": "下载",
+      "downloadAriaLabel": "下载 {version}",
+      "releaseType": {
+        "release": "正式版",
+        "beta": "测试版",
+        "alpha": "内测版"
+      },
+      "releaseTypeShort": {
+        "release": "R",
+        "beta": "B",
+        "alpha": "A"
+      },
+      "fileSize": {
+        "megabyte": "MB",
+        "kilobyte": "KB",
+        "byte": "B"
+      },
+      "compact": {
+        "million": "M",
+        "thousand": "k"
+      },
+      "manage": {
+        "ariaLabel": "版本创建表单",
+        "sections": {
+          "details": {
+            "title": "版本信息",
+            "description": "填写版本号、类型与更新内容"
+          },
+          "compatibility": {
+            "title": "兼容性",
+            "description": "填写支持的加载器和游戏版本，使用逗号或换行分隔"
+          },
+          "files": {
+            "title": "文件信息",
+            "description": "选择文件，上传校验通过后创建版本草稿"
+          }
+        },
+        "fields": {
+          "versionNumber": {
+            "label": "版本号",
+            "placeholder": "例如：1.0.0"
+          },
+          "versionType": {
+            "label": "版本类型",
+            "placeholder": "选择版本类型"
+          },
+          "versionName": {
+            "label": "版本名称",
+            "placeholder": "例如：Initial Release"
+          },
+          "changelog": {
+            "label": "更新日志",
+            "placeholder": "描述本次版本的主要变更"
+          },
+          "featured": {
+            "label": "设为精选版本"
+          },
+          "publish": {
+            "label": "创建后立即发布",
+            "description": "发布后版本将显示在公开的版本历史中"
+          },
+          "loaders": {
+            "label": "加载器",
+            "placeholder": "fabric, forge"
+          },
+          "gameVersions": {
+            "label": "游戏版本",
+            "placeholder": "1.20.4, 1.20.1"
+          },
+          "filename": {
+            "label": "文件名",
+            "placeholder": "example.jar"
+          },
+          "downloadUrl": {
+            "label": "下载链接",
+            "placeholder": "https://example.com/example.jar"
+          },
+          "fileSize": {
+            "label": "文件大小（字节）",
+            "placeholder": "123456"
+          },
+          "fileType": {
+            "label": "文件类型",
+            "placeholder": "jar"
+          },
+          "hashSha1": {
+            "label": "SHA1",
+            "placeholder": "可选"
+          },
+          "hashSha512": {
+            "label": "SHA512",
+            "placeholder": "可选"
+          }
+        },
+        "columns": {
+          "actions": "操作"
+        },
+        "actions": {
+          "create": "创建版本",
+          "creating": "创建中...",
+          "publish": "发布",
+          "publishing": "发布中...",
+          "published": "已发布",
+          "republish": "重新发布",
+          "draft": "草稿",
+          "pending": "审核中",
+          "rejected": "已拒绝",
+          "archived": "已归档",
+          "publishResource": "发布版本与资源"
+        },
+        "toast": {
+          "success": {
+            "title": "创建成功",
+            "description": "版本已创建"
+          },
+          "error": {
+            "title": "创建失败",
+            "description": "创建版本时出错，请重试"
+          },
+          "publishFailed": {
+            "title": "发布失败",
+            "description": "版本已创建，但发布失败"
+          },
+          "publishSuccess": {
+            "title": "已发布",
+            "description": "版本已成功发布"
+          },
+          "publishError": {
+            "title": "发布失败",
+            "description": "发布版本时出错，请重试"
+          }
+        },
+        "errors": {
+          "versionNumberRequired": "版本号不能为空",
+          "versionTypeRequired": "请选择版本类型",
+          "nameTooLong": "版本名称过长",
+          "changelogTooLong": "更新日志过长",
+          "filenameRequired": "文件名不能为空",
+          "downloadUrlRequired": "下载链接不能为空",
+          "invalidUrl": "请输入有效的 URL",
+          "fileSizeRequired": "文件大小不能为空",
+          "fileSizeInvalid": "文件大小必须为正整数",
+          "fileTypeTooLong": "文件类型过长",
+          "hashTooLong": "哈希值过长"
+        },
+        "upload": {
+          "label": "选择版本文件",
+          "required": "请选择一个版本文件",
+          "tooLarge": "文件不能超过 {limit} MiB；当前发布流程暂不支持更大的整合包",
+          "description": "支持 JAR、ZIP、MC pack，当前最大 {limit} MiB。上传后由服务端校验并计算大小与哈希。"
+        }
+      },
+      "publish": {
+        "title": "发布版本",
+        "description": "确认后版本将显示在公开的版本历史中。",
+        "fields": {
+          "gameVersions": "游戏版本",
+          "loaders": "加载器"
+        },
+        "actions": {
+          "back": "返回版本管理"
+        },
+        "notice": {
+          "published": {
+            "title": "版本已发布",
+            "description": "该版本已出现在公开的版本历史中。"
+          },
+          "unavailable": {
+            "title": "暂不可发布",
+            "description": "当前状态为 {status}，请等待状态变更后再发布。"
+          }
+        }
+      }
+    },
+    "common": {
+      "byAuthor": "作者 {author}",
+      "cta": "查看详情"
+    },
+    "settings": {
+      "ariaLabel": "资源设置表单",
+      "toast": {
+        "success": {
+          "title": "保存成功",
+          "description": "资源设置已更新"
+        },
+        "error": {
+          "title": "保存失败",
+          "description": "更新资源设置时出错，请重试"
+        }
+      },
+      "sections": {
+        "basic": {
+          "title": "基本信息",
+          "description": "设置资源的名称、标识符和简介"
+        },
+        "visibility": {
+          "title": "可见性",
+          "description": "控制谁可以看到这个资源"
+        },
+        "links": {
+          "title": "外部链接",
+          "description": "添加源代码、问题跟踪和社区链接"
+        }
+      },
+      "fields": {
+        "name": {
+          "label": "名称",
+          "placeholder": "输入资源名称"
+        },
+        "slug": {
+          "label": "Slug",
+          "placeholder": "my-resource",
+          "description": "URL 中的唯一标识符：/{handle}/{slug}"
+        },
+        "summary": {
+          "label": "简介",
+          "placeholder": "简短描述你的资源",
+          "description": "简介将显示在资源列表和搜索结果中（最多 256 字符）"
+        },
+        "visibility": {
+          "label": "可见性",
+          "placeholder": "选择可见性",
+          "options": {
+            "public": "公开",
+            "unlisted": "不公开列出",
+            "private": "私有"
+          },
+          "notes": {
+            "public": "所有人都可以看到此资源",
+            "unlisted": "有链接的人可以访问，但不会出现在公开列表中",
+            "private": "只有你和团队成员可以访问"
+          }
+        },
+        "license": {
+          "label": "许可证",
+          "placeholder": "例如：MIT, GPL-3.0, All Rights Reserved",
+          "description": "指定资源的使用许可证"
+        },
+        "sourceUrl": {
+          "label": "源代码链接",
+          "placeholder": "https://github.com/username/repo"
+        },
+        "issuesUrl": {
+          "label": "问题跟踪链接",
+          "placeholder": "https://github.com/username/repo/issues"
+        },
+        "wikiUrl": {
+          "label": "Wiki 链接",
+          "placeholder": "https://wiki.example.com"
+        },
+        "discordUrl": {
+          "label": "Discord 链接",
+          "placeholder": "https://discord.gg/invite-code"
+        }
+      },
+      "actions": {
+        "save": "保存更改",
+        "saving": "保存中..."
+      },
+      "errors": {
+        "nameRequired": "名称不能为空",
+        "slugRequired": "Slug 不能为空",
+        "slugInvalid": "Slug 只能包含小写字母、数字和连字符",
+        "summaryRequired": "简介不能为空",
+        "summaryTooLong": "简介不能超过 256 个字符",
+        "invalidUrl": "请输入有效的 URL"
+      }
+    },
+    "empty": {
+      "title": "暂无资源",
+      "description": "没有找到符合条件的资源，请尝试调整筛选条件。",
+      "failed": "资源搜索暂时失败，请重试。",
+      "retry": "重试"
+    },
+    "licenses": {
+      "openSource": "开源"
+    },
+    "tags": {
+      "ariaLabel": "标签分类表单",
+      "sections": {
+        "categories": {
+          "title": "分类",
+          "description": "选择最适合描述此资源的分类，帮助用户更容易发现它"
+        },
+        "tags": {
+          "title": "自定义标签",
+          "description": "添加自定义标签来进一步描述资源特性，按 Enter 或逗号添加"
+        }
+      },
+      "fields": {
+        "categories": {
+          "label": "资源分类",
+          "description": "选择一个或多个分类"
+        },
+        "tags": {
+          "label": "自定义标签",
+          "description": "添加自定义标签来进一步描述资源",
+          "placeholder": "输入标签后按 Enter 添加…"
+        }
+      },
+      "actions": {
+        "save": "保存更改",
+        "saving": "保存中..."
+      },
+      "toast": {
+        "success": {
+          "title": "保存成功",
+          "description": "标签分类已更新"
+        },
+        "error": {
+          "title": "保存失败",
+          "description": "更新标签分类时出错，请重试"
+        }
+      }
+    }
+  },
+  "mod": {
+    "seo": {
+      "title": "模组",
+      "description": "浏览和下载 Minecraft 模组，包括 Fabric、Forge、NeoForge 等各类模组加载器的模组资源。"
+    },
+    "section": {
+      "label": "模组",
+      "subtitle": "Lensocraft 精选模组"
+    },
+    "toolbar": {
+      "searchLabel": "搜索模组",
+      "searchPlaceholder": "搜索模组、作者或标签…"
+    },
+    "filters": {
+      "loaders": {
+        "fabric": "Fabric",
+        "forge": "Forge",
+        "neoforge": "NeoForge",
+        "quilt": "Quilt",
+        "babric": "Babric",
+        "btaBabric": "BTA (Babric)",
+        "javaAgent": "Java Agent",
+        "legacyFabric": "Legacy Fabric",
+        "liteloader": "LiteLoader",
+        "risugamiModloader": "Risugami's ModLoader",
+        "nilloader": "NilLoader",
+        "ornithe": "Ornithe",
+        "rift": "Rift"
+      },
+      "categories": {
+        "adventure": "冒险",
+        "cursed": "诅咒",
+        "decoration": "装饰",
+        "economy": "经济",
+        "equipment": "装备",
+        "food": "食物",
+        "gameMechanics": "游戏机制",
+        "library": "前置库",
+        "magic": "魔法",
+        "management": "管理",
+        "minigame": "小游戏",
+        "mobs": "生物",
+        "optimization": "优化",
+        "social": "社交",
+        "storage": "存储",
+        "technology": "科技",
+        "transportation": "交通",
+        "utility": "实用工具",
+        "worldGeneration": "世界生成"
+      }
+    },
+    "tags": {
+      "utility": "实用工具",
+      "gameMechanics": "游戏机制",
+      "clientSide": "客户端",
+      "serverSide": "服务端",
+      "serverSafe": "服务器安全",
+      "optimization": "优化",
+      "library": "前置库",
+      "worldgen": "世界生成",
+      "adventure": "冒险",
+      "technology": "科技",
+      "magic": "魔法",
+      "progression": "进度",
+      "enchanting": "附魔",
+      "coOp": "协作",
+      "exploration": "探索",
+      "lightweight": "轻量"
+    }
+  },
+  "plugin": {
+    "seo": {
+      "title": "插件",
+      "description": "浏览和下载 Minecraft 服务器插件，支持 Spigot、Paper、Bukkit 等各类服务端平台。"
+    },
+    "section": {
+      "label": "插件",
+      "subtitle": "Lensocraft 精选 · 不兜圈子"
+    },
+    "hero": {
+      "eyebrow": "精选推荐",
+      "title": "为 Lensocraft 服务器打磨的稳定插件",
+      "description": "每个条目都经过性能、默认配置与低心智成本检查。类似 Modrinth 的体验，但聚焦我们的栈。",
+      "badges": {
+        "primary": "已通过审核",
+        "secondary": "每周更新"
+      }
+    },
+    "toolbar": {
+      "searchLabel": "搜索插件",
+      "searchPlaceholder": "搜索插件、作者或标签…",
+      "quickSearch": "快速搜索",
+      "chips": {
+        "serverReady": "服务端就绪",
+        "adventureFriendly": "冒险友好",
+        "noInvasiveConfigs": "无需侵入式配置"
+      }
+    },
+    "filters": {
+      "loaders": {
+        "bukkit": "Bukkit",
+        "folia": "Folia",
+        "paper": "Paper",
+        "purpur": "Purpur",
+        "spigot": "Spigot",
+        "sponge": "Sponge",
+        "bungeecord": "BungeeCord",
+        "geyserExtension": "Geyser 扩展",
+        "velocity": "Velocity",
+        "waterfall": "Waterfall"
+      },
+      "categories": {
+        "adventure": "冒险",
+        "cursed": "诅咒",
+        "decoration": "装饰",
+        "economy": "经济",
+        "equipment": "装备",
+        "food": "食物",
+        "gameMechanics": "游戏机制",
+        "library": "前置库",
+        "magic": "魔法",
+        "management": "管理",
+        "minigame": "小游戏",
+        "mobs": "生物",
+        "optimization": "优化",
+        "social": "社交",
+        "storage": "存储",
+        "technology": "科技",
+        "transportation": "交通",
+        "utility": "实用工具",
+        "worldGeneration": "世界生成"
+      }
+    },
+    "tags": {
+      "utility": "实用工具",
+      "gameMechanics": "游戏机制",
+      "serverSafe": "服务器安全",
+      "progression": "进度",
+      "enchanting": "附魔",
+      "adventure": "冒险",
+      "worldgen": "世界生成",
+      "coOp": "协作",
+      "exploration": "探索",
+      "lightweight": "轻量"
+    },
+    "compatibility": {
+      "clientServer": "客户端 + 服务器",
+      "serverOnly": "服务器"
+    }
+  },
+  "map": {
+    "seo": {
+      "title": "地图",
+      "description": "浏览和下载 Minecraft 地图，包括冒险地图、生存地图、小游戏地图等各类地图资源。"
+    },
+    "section": {
+      "label": "地图",
+      "subtitle": "Lensocraft 精选地图"
+    },
+    "toolbar": {
+      "searchLabel": "搜索地图",
+      "searchPlaceholder": "搜索地图、作者或标签…"
+    },
+    "filters": {
+      "categories": {
+        "adventure": "冒险",
+        "survival": "生存",
+        "minigame": "小游戏",
+        "parkour": "跑酷",
+        "puzzle": "解谜",
+        "horror": "恐怖",
+        "building": "建筑",
+        "pvp": "PvP"
+      }
+    }
+  },
+  "resourcepack": {
+    "seo": {
+      "title": "资源包",
+      "description": "浏览和下载 Minecraft 资源包，包括高清材质、简约风格、主题材质等各类资源包。"
+    },
+    "section": {
+      "label": "资源包",
+      "subtitle": "Lensocraft 精选资源包"
+    },
+    "toolbar": {
+      "searchLabel": "搜索资源包",
+      "searchPlaceholder": "搜索资源包、作者或标签…"
+    },
+    "filters": {
+      "categories": {
+        "realistic": "写实",
+        "simplistic": "简约",
+        "themed": "主题",
+        "utility": "实用",
+        "font": "字体",
+        "gui": "界面",
+        "audio": "音效"
+      }
+    }
+  },
+  "shaderpack": {
+    "seo": {
+      "title": "光影",
+      "description": "浏览和下载 Minecraft 光影包，支持 Iris、OptiFine 等光影加载器。"
+    },
+    "section": {
+      "label": "光影",
+      "subtitle": "Lensocraft 精选光影"
+    },
+    "toolbar": {
+      "searchLabel": "搜索光影",
+      "searchPlaceholder": "搜索光影、作者或标签…"
+    },
+    "filters": {
+      "loaders": {
+        "iris": "Iris",
+        "optifine": "OptiFine"
+      }
+    }
+  },
+  "datapack": {
+    "seo": {
+      "title": "数据包",
+      "description": "浏览和下载 Minecraft 数据包，使用原版数据包系统修改游戏内容。"
+    },
+    "section": {
+      "label": "数据包",
+      "subtitle": "Lensocraft 精选数据包"
+    },
+    "toolbar": {
+      "searchLabel": "搜索数据包",
+      "searchPlaceholder": "搜索数据包、作者或标签…"
+    },
+    "filters": {
+      "categories": {
+        "adventure": "冒险",
+        "cursed": "诅咒",
+        "decoration": "装饰",
+        "economy": "经济",
+        "equipment": "装备",
+        "food": "食物",
+        "gameMechanics": "游戏机制",
+        "library": "前置库",
+        "magic": "魔法",
+        "management": "管理",
+        "minigame": "小游戏",
+        "mobs": "生物",
+        "optimization": "优化",
+        "social": "社交",
+        "storage": "存储",
+        "technology": "科技",
+        "transportation": "交通",
+        "utility": "实用工具",
+        "worldGeneration": "世界生成"
+      }
+    }
+  },
+  "modpack": {
+    "seo": {
+      "title": "整合包",
+      "description": "浏览和下载 Minecraft 整合包，精心搭配的模组合集，开箱即用。"
+    },
+    "section": {
+      "label": "整合包",
+      "subtitle": "Lensocraft 精选整合包"
+    },
+    "toolbar": {
+      "searchLabel": "搜索整合包",
+      "searchPlaceholder": "搜索整合包、作者或标签…"
+    },
+    "filters": {
+      "loaders": {
+        "fabric": "Fabric",
+        "forge": "Forge",
+        "neoforge": "NeoForge",
+        "quilt": "Quilt"
+      },
+      "categories": {
+        "adventure": "冒险",
+        "cursed": "诅咒",
+        "decoration": "装饰",
+        "economy": "经济",
+        "equipment": "装备",
+        "food": "食物",
+        "gameMechanics": "游戏机制",
+        "library": "前置库",
+        "magic": "魔法",
+        "management": "管理",
+        "minigame": "小游戏",
+        "mobs": "生物",
+        "optimization": "优化",
+        "social": "社交",
+        "storage": "存储",
+        "technology": "科技",
+        "transportation": "交通",
+        "utility": "实用工具",
+        "worldGeneration": "世界生成"
+      }
+    }
+  },
+  "docs": {
+    "seo": {
+      "title": "文档",
+      "description": "Lensocraft 文档中心"
+    },
+    "layout": {
+      "mobileTitle": "文档",
+      "navigation": "导航",
+      "onThisPage": "本页目录"
+    },
+    "sidebar": {
+      "documentation": "文档目录",
+      "management": "资源管理",
+      "docsEdit": "编辑文档",
+      "back": "返回",
+      "fixedSection": {
+        "overview": "资源概述",
+        "versions": "版本历史"
+      },
+      "managementNav": {
+        "title": "资源设置",
+        "general": "基本信息",
+        "links": "外部链接",
+        "tags": "标签分类",
+        "versions": "版本管理",
+        "gallery": "图片画廊",
+        "members": "成员管理"
+      },
+      "docsEditNav": {
+        "newFolder": "新建文件夹",
+        "newDoc": "新建文档",
+        "selectToEdit": "选择一个文档进行编辑",
+        "loading": "加载中...",
+        "save": "保存",
+        "saving": "保存中...",
+        "saveSuccessTitle": "已保存",
+        "saveSuccessDesc": "文档内容已更新",
+        "saveErrorTitle": "保存失败",
+        "saveErrorDesc": "未保存内容保留在编辑器中。请重试；如文档已被修改，请先保留当前内容再重新加载。",
+        "loadError": "文档加载失败，已禁止保存空内容覆盖原文。",
+        "retry": "重试加载",
+        "publicationState": "文档可见状态",
+        "draft": "草稿",
+        "published": "已发布",
+        "archived": "已归档",
+        "delete": "删除",
+        "deleting": "删除中...",
+        "deleteConfirm": "确定要删除该文档吗？",
+        "deleteConfirmHint": "再次点击“删除”即可确认",
+        "deletePending": "删除功能即将上线",
+        "deleteSuccessTitle": "已删除",
+        "deleteSuccessDesc": "文档已删除",
+        "deleteErrorTitle": "删除失败",
+        "deleteErrorDesc": "请稍后重试",
+        "renamePending": "重命名功能即将上线",
+        "renameDialog": {
+          "title": "重命名",
+          "nameLabel": "名称",
+          "namePlaceholder": "输入名称",
+          "nameRequired": "名称不能为空",
+          "slugLabel": "URL 标识符",
+          "slugPlaceholder": "例如: getting-started",
+          "save": "保存",
+          "saving": "保存中...",
+          "cancel": "取消"
+        },
+        "renameSuccessTitle": "已更新",
+        "renameSuccessDesc": "名称已更新",
+        "renameErrorTitle": "更新失败",
+        "renameErrorDesc": "请稍后重试",
+        "deleteDialog": {
+          "title": "确认删除",
+          "description": "此操作不可撤销，确认删除？",
+          "confirm": "删除",
+          "deleting": "删除中...",
+          "cancel": "取消"
+        }
+      },
+      "contextMenu": {
+        "newFolder": "新建文件夹",
+        "newDoc": "新建文档",
+        "rename": "重命名",
+        "delete": "删除"
+      },
+      "folderDialog": {
+        "title": "新建文件夹",
+        "description": "创建一个新的文档文件夹来组织您的文档。",
+        "fields": {
+          "title": {
+            "label": "文件夹名称",
+            "placeholder": "输入文件夹名称"
+          },
+          "slug": {
+            "label": "URL 标识符",
+            "placeholder": "folder-slug"
+          }
+        },
+        "validation": {
+          "titleRequired": "请输入文件夹名称",
+          "titleTooLong": "文件夹名称不能超过 100 个字符",
+          "slugRequired": "请输入 URL 标识符",
+          "slugTooLong": "URL 标识符不能超过 100 个字符",
+          "slugInvalid": "URL 标识符只能包含小写字母、数字和连字符"
+        },
+        "cancel": "取消",
+        "create": "创建",
+        "creating": "创建中...",
+        "success": {
+          "title": "创建成功",
+          "description": "文件夹已成功创建"
+        },
+        "error": {
+          "title": "创建失败",
+          "description": "创建文件夹时发生错误，请重试"
+        }
+      },
+      "docDialog": {
+        "title": "新建文档",
+        "description": "创建一个新的文档页面。",
+        "fields": {
+          "title": {
+            "label": "文档标题",
+            "placeholder": "输入文档标题"
+          },
+          "slug": {
+            "label": "URL 标识符",
+            "placeholder": "document-slug"
+          }
+        },
+        "validation": {
+          "titleRequired": "请输入文档标题",
+          "titleTooLong": "文档标题不能超过 255 个字符",
+          "slugRequired": "请输入 URL 标识符",
+          "slugTooLong": "URL 标识符不能超过 100 个字符",
+          "slugInvalid": "URL 标识符只能包含小写字母、数字和连字符"
+        },
+        "cancel": "取消",
+        "create": "创建",
+        "creating": "创建中...",
+        "success": {
+          "title": "创建成功",
+          "description": "文档已成功创建"
+        },
+        "error": {
+          "title": "创建失败",
+          "description": "创建文档时发生错误，请重试"
+        }
+      }
+    },
+    "meta": {
+      "defaultDescription": "Lensocraft 资源详情"
+    },
+    "editor": {
+      "placeholder": "输入 '/' 打开命令菜单...",
+      "headingPlaceholder": "标题 {level}",
+      "slashCommand": {
+        "text": {
+          "title": "正文",
+          "description": "输入普通文本内容"
+        },
+        "heading1": {
+          "title": "一级标题",
+          "description": "大号章节标题"
+        },
+        "heading2": {
+          "title": "二级标题",
+          "description": "中号章节标题"
+        },
+        "heading3": {
+          "title": "三级标题",
+          "description": "小号章节标题"
+        },
+        "bulletList": {
+          "title": "无序列表",
+          "description": "创建简单的项目列表"
+        },
+        "numberedList": {
+          "title": "有序列表",
+          "description": "创建带编号的列表"
+        },
+        "quote": {
+          "title": "引用",
+          "description": "插入引用块"
+        },
+        "codeBlock": {
+          "title": "代码块",
+          "description": "插入代码片段"
+        },
+        "divider": {
+          "title": "分割线",
+          "description": "插入水平分割线"
+        },
+        "image": {
+          "title": "图片",
+          "description": "通过 URL 添加图片",
+          "prompt": "请输入图片 URL："
+        }
+      },
+      "floatingMenu": {
+        "bold": "加粗",
+        "italic": "斜体",
+        "strikethrough": "删除线",
+        "code": "行内代码",
+        "highlight": "高亮",
+        "link": "添加链接",
+        "unlink": "移除链接",
+        "linkPlaceholder": "https://...",
+        "apply": "确定"
+      }
+    }
+  },
+  "footer": {
+    "copyright": "Lensocraft © 2026",
+    "logout": "登出",
+    "signUp": "注册",
+    "hasAccount": "已有账号？",
+    "signIn": "登录",
+    "terms": "用户条款",
+    "attributions": "归属",
+    "groups": {
+      "product": "产品",
+      "resources": "资源",
+      "company": "公司",
+      "legal": "法律"
+    },
+    "links": {
+      "explore": "探索",
+      "createProject": "创建项目",
+      "pricing": "定价",
+      "docs": "文档",
+      "api": "API",
+      "helpCenter": "帮助中心",
+      "aboutUs": "关于我们",
+      "blog": "博客",
+      "contactUs": "联系我们",
+      "privacy": "隐私政策"
+    }
+  }
+}

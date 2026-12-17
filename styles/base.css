@@ -1,0 +1,10 @@
+/* Base layer - global element styles */
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  ::selection {
+    @apply bg-primary/40 text-primary-foreground;
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lensocraft-local",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-13",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "vars": {
+    "FRONTEND_ORIGIN": "http://localhost:3000",
+    "UPLOAD_MAX_BYTES": "16777216",
+    "MAIL_MODE": "local",
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lensocraft-local",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations",
+    },
+  ],
+  "r2_buckets": [
+    { "binding": "FILES", "bucket_name": "lensocraft-local-files" },
+  ],
+  "observability": { "enabled": true },
+}

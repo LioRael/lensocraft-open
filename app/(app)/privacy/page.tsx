@@ -1,0 +1,1 @@
+export default function Privacy() { return <main><h1>Local demonstration privacy</h1><p>The demonstration stores test accounts and uploads in your local environment. Do not enter real personal information.</p></main>; }

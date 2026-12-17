@@ -1,0 +1,36 @@
+{
+  "name": "lensocraft-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "types": "wrangler types worker-env.d.ts --include-runtime false",
+    "typecheck": "tsc --noEmit",
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "dev": "wrangler dev --local --ip 127.0.0.1",
+    "migrate:local": "wrangler d1 migrations apply lensocraft-local --local",
+    "test": "npm run build && npm run test:prepare && node --test --test-concurrency=1 test/slice.test.mjs",
+    "test:prepare": "wrangler deploy --dry-run --config wrangler.test.jsonc --outdir dist/faults",
+    "import:local": "esbuild tools/local.ts --bundle --platform=node --packages=external --format=esm --outfile=.wrangler/local.mjs && node .wrangler/local.mjs",
+    "test:docs": "npm run test:prepare && node --test --test-concurrency=1 test/docs.test.mjs"
+  },
+  "dependencies": {
+    "@lenso/auth": "0.5.4",
+    "@lenso/core": "0.3.1",
+    "@lenso/db": "0.1.2",
+    "@lenso/storage": "0.2.1",
+    "@lenso/tasks": "0.4.0",
+    "@lenso/web": "0.3.2",
+    "@lenso/workers": "0.2.2",
+    "drizzle-orm": "0.45.3",
+    "zod": "4.6.5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261008.1",
+    "@types/node": "25.3.5",
+    "hono": "4.11.1",
+    "miniflare": "5.20261006.0-alpha",
+    "typescript": "7.0.2",
+    "wrangler": "4.148.0",
+    "esbuild": "0.28.1"
+  }
+}

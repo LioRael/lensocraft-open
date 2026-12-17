@@ -1,0 +1,7 @@
+{
+  "name": "lensocraft-test-faults",
+  "main": "test/fixtures/resource-faults.ts",
+  "compatibility_date": "2026-10-13",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+}

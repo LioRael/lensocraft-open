@@ -1,0 +1,25 @@
+/* Custom utilities */
+
+/* Container utility with responsive padding */
+@utility container {
+  max-width: 1428px;
+  padding-inline: calc(var(--spacing) * 4);
+  margin-inline: auto;
+
+  @media (min-width: 64rem) {
+    padding-inline: calc(var(--spacing) * 6);
+  }
+}
+
+/* Grid border color utility with transparency */
+@utility grid-border-color {
+  border-color: color-mix(in oklab, var(--border) 50%, transparent);
+}
+
+@utility h-minus-header {
+  height: calc(100svh - var(--header-height));
+}
+
+@utility min-h-minus-header {
+  min-height: calc(100svh - var(--header-height));
+}

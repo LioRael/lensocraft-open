@@ -1,0 +1,19 @@
+/* Main stylesheet - imports all style modules */
+
+/* External dependencies */
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Theme system */
+@import "../styles/theme/tokens.css";
+@import "../styles/theme/variables.css";
+
+/* Base styles */
+@import "../styles/base.css";
+
+/* Utilities and components */
+@import "../styles/utilities.css";
+@import "../styles/components.css";
+
+/* Plugins */
+/*@plugin "@toolwind/corner-shape";*/

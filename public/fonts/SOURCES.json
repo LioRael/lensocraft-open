@@ -1,0 +1,37 @@
+[
+  {
+    "package": "@fontsource-variable/inter",
+    "version": "5.3.0",
+    "archive_sha256": "d26710dd38e7217484a1d47ee76c024977ec550548876f26d06ed1844af09a14",
+    "css": [
+      "package/index.css"
+    ]
+  },
+  {
+    "package": "@fontsource-variable/geist-mono",
+    "version": "5.3.0",
+    "archive_sha256": "af7a9f156602b859efa95cd1acb824a5322c51a1eca53afb38ed033885736a70",
+    "css": [
+      "package/index.css"
+    ]
+  },
+  {
+    "package": "@fontsource-variable/noto-sans-sc",
+    "version": "5.3.1",
+    "archive_sha256": "95a11c5bbacd9995d94fc8cf964ee687307aacf20957ca6a4a16077519388163",
+    "css": [
+      "package/index.css"
+    ]
+  },
+  {
+    "package": "@fontsource/lxgw-wenkai-tc",
+    "version": "5.3.1",
+    "archive_sha256": "6640f96e1ebb20c5859c2c6303b8feeacd79e0f3f9884aa7dc56add0c0dc47a6",
+    "css": [
+      "package/chinese-traditional-400.css",
+      "package/chinese-traditional-700.css",
+      "package/latin-400.css",
+      "package/latin-700.css"
+    ]
+  }
+]

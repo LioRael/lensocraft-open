@@ -1,0 +1,10 @@
+ALTER TABLE resources ADD COLUMN search_text TEXT NOT NULL DEFAULT '';
+ALTER TABLE resources ADD COLUMN downloads INTEGER NOT NULL DEFAULT 0 CHECK(downloads>=0);
+ALTER TABLE resources ADD COLUMN followers INTEGER NOT NULL DEFAULT 0 CHECK(followers>=0);
+UPDATE resources SET search_text=lower(name||' '||summary);
+CREATE INDEX resources_public_discovery ON resources(game_id,resource_type,status,visibility,updated_at,id);
+CREATE TABLE team_invitations(id TEXT PRIMARY KEY,team_id TEXT NOT NULL REFERENCES owners(id),invitee_id TEXT NOT NULL REFERENCES accounts(id),inviter_id TEXT NOT NULL REFERENCES accounts(id),role TEXT NOT NULL CHECK(role IN('editor','viewer')),token_digest TEXT NOT NULL UNIQUE,status TEXT NOT NULL CHECK(status IN('pending','accepted','declined','cancelled','expired')),expires_at INTEGER NOT NULL,created_at TEXT NOT NULL,updated_at TEXT NOT NULL,message TEXT,consumption_key TEXT);
+CREATE UNIQUE INDEX team_pending_invitation ON team_invitations(team_id,invitee_id) WHERE status='pending';
+CREATE TABLE local_invitation_mail(id TEXT PRIMARY KEY,invitation_id TEXT NOT NULL UNIQUE REFERENCES team_invitations(id),recipient_id TEXT NOT NULL REFERENCES accounts(id),recipient_email TEXT NOT NULL,subject TEXT NOT NULL,text TEXT NOT NULL,html TEXT NOT NULL,created_at TEXT NOT NULL);
+ALTER TABLE accounts ADD COLUMN email_verified INTEGER NOT NULL DEFAULT 0 CHECK(email_verified IN(0,1));
+UPDATE accounts SET email_verified=1 WHERE email LIKE '%.test' AND id IN(SELECT account_id FROM external_identities WHERE source='authrs-synthetic');

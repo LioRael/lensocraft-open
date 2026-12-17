@@ -1,0 +1,23 @@
+{
+  "name": "Lensocraft \u8d44\u6e90\u7ad9",
+  "short_name": "Lensocraft",
+  "description": "\u6a21\u7ec4\u3001\u6574\u5408\u5305\u3001\u6750\u8d28\u3001\u5149\u5f71\u4e0e\u670d\u52a1\u7aef\u63d2\u4ef6\u7684\u8d44\u6e90\u5206\u4eab\u7ad9\u3002",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/lensocraft-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "zh-CN",
+  "categories": [
+    "games",
+    "utilities"
+  ]
+}
